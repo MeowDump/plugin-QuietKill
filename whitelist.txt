@@ -1,0 +1,7 @@
+me.yuki.folk
+app.lawnchair
+app.lawnchair.nightly
+app.lawnchair.dev
+com.meow.dump
+com.google.android.inputmethod.latin
+org.frknkrc44.hma_oss
